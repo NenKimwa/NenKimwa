@@ -12,26 +12,11 @@ I build AI powered automation solutions that connect healthcare operations with 
 
 ## 🚀 Featured Projects
 
-### 1. OWC Healthcare RAG & Automation
+### 1. Healthcare RAG & Automation
 
-*A healthcare knowledge retrieval and automation system technical case study and documentation in progress.*
+An independent portfolio project exploring how Retrieval-Augmented Generation, meaning-based information retrieval and workflow automation can support access to structured healthcare information.
 
-**Technology stack:**
-
-- n8n
-- OpenAI Embeddings (`text-embedding-3-small`)
-- GPT-4o-mini
-- Supabase
-- PostgreSQL and pgvector
-- JavaScript and REST APIs
-
-**Key implementation areas:**
-
-- Semantic knowledge retrieval
-- PostgreSQL vector similarity search
-- Healthcare specific prompt engineering
-- Conversation and session management
-- Human escalation workflows
+https://github.com/NenKimwa/Healthcare-RAG-Automation
 
 ### 2. KimwaBot  AI Healthcare Assistant
 
