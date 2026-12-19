@@ -20,15 +20,13 @@ A practical project exploring how AI-powered semantic search can help retrieve r
 
 Technology stack: n8n, OpenAI, Supabase, PostgreSQL and pgvector.
 
-[https://github.com/NenKimwa/Healthcare-RAG-Automation](https://github.com/NenKimwa/OWC-Healthcare-RAG-Automation)
+https://github.com/NenKimwa/OWC-Healthcare-RAG-Automation
 
 ### 2. KimwaBot  AI Healthcare Assistant
 
 An AI-powered WhatsApp healthcare assistant designed to support patient enquiries, appointment coordination and healthcare service information.
 
 Technology stack: n8n, OpenAI, WhatsApp, Twilio and Airtable.
-
-**Technology stack:** n8n, OpenAI, WhatsApp, Twilio and Airtable.
 
 [View GitHub Repository](https://github.com/NenKimwa/Kimwa-Bot-AI-Healthcare-Assistant)
 
