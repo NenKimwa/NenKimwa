@@ -16,7 +16,7 @@ I build AI powered automation solutions that connect healthcare operations with 
 
 An independent portfolio project exploring how Retrieval-Augmented Generation, meaning-based information retrieval and workflow automation can support access to structured healthcare information.
 
-https://github.com/NenKimwa/Healthcare-RAG-Automation
+[https://github.com/NenKimwa/Healthcare-RAG-Automation](https://github.com/NenKimwa/OWC-Healthcare-RAG-Automation)
 
 ### 2. KimwaBot  AI Healthcare Assistant
 
